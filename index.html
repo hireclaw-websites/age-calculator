@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgeCalc - How Old Are You Really?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="balloon balloon-1">🎈</div>
+        <div class="balloon balloon-2">🎈</div>
+        <div class="balloon balloon-3">🎈</div>
+        <div class="balloon balloon-4">🎈</div>
+        
+        <header>
+            <h1>🎂 AgeCalc</h1>
+            <p class="subtitle">Discover your age in every way possible!</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="birthdate">When were you born?</label>
+                <div class="input-wrapper">
+                    <input type="date" id="birthdate" max="">
+                    <button id="calculate-btn" class="btn-primary">
+                        <span>Calculate</span>
+                        ✨
+                    </button>
+                </div>
+                <p class="hint">Enter your birthdate to unlock all the fun facts!</p>
+            </div>
+
+            <div id="results" class="results-section hidden">
+                <div class="result-card main-result">
+                    <div class="result-icon">🎉</div>
+                    <h2>You are</h2>
+                    <div class="age-display">
+                        <span id="age-years" class="big-number">0</span>
+                        <span class="unit">years</span>
+                        <span id="age-months" class="big-number">0</span>
+                        <span class="unit">months</span>
+                        <span id="age-days" class="big-number">0</span>
+                        <span class="unit">days</span>
+                    </div>
+                    <p id="exact-age" class="exact-text">old</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">⏰</div>
+                        <div class="stat-value" id="hours-lived">0</div>
+                        <div class="stat-label">Hours lived</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-value" id="minutes-lived">0</div>
+                        <div class="stat-label">Minutes lived</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-value" id="seconds-lived">0</div>
+                        <div class="stat-label">Seconds lived</div>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">🎂</div>
+                        <h3>Next Birthday</h3>
+                        <div id="next-birthday" class="info-value">--</div>
+                        <div id="countdown" class="countdown">-- days to go!</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⭐</div>
+                        <h3>Zodiac Sign</h3>
+                        <div id="zodiac-sign" class="info-value">--</div>
+                        <div id="zodiac-dates" class="info-sub">--</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">👥</div>
+                        <h3>Generation</h3>
+                        <div id="generation" class="info-value">--</div>
+                        <div id="generation-range" class="info-sub">--</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📅</div>
+                        <h3>Born On</h3>
+                        <div id="day-born" class="info-value">--</div>
+                        <div id="day-born-full" class="info-sub">--</div>
+                    </div>
+                </div>
+
+                <div class="share-section">
+                    <button id="share-btn" class="btn-secondary">
+                        <span>📤 Share Results</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with 💜 and 🎈</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
